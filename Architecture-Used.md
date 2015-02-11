@@ -1,1 +1,1 @@
- TBD
+Amazon AWS - EC2 + S2

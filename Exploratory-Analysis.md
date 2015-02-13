@@ -1,0 +1,1 @@
+Here is the initial draft: [HERE](http://htmlpreview.github.io/?https://github.com/JovanSardinha/Project_Adleman/blob/master/initial_exploration/initial_exploration.html)

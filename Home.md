@@ -3,8 +3,9 @@ Project Adleman, is a machine learning project that is exploring techniques to c
 
 ## Table of Contents:
 1. [Architecture Used](https://github.com/JovanSardinha/Project_Adleman/wiki/Architecture-Used)
-2. [Feature Engineering](https://github.com/JovanSardinha/Project_Adleman/wiki/Feature-Engineering)  
-10. [About Used](https://github.com/JovanSardinha/Project_Adleman/wiki/About-Us)
+2. [Exploratory Analysis](https://github.com/JovanSardinha/Project_Adleman/wiki/Feature-Engineering)  
+3. [Feature Engineering](https://github.com/JovanSardinha/Project_Adleman/wiki/Feature-Engineering)  
+10. [About Us](https://github.com/JovanSardinha/Project_Adleman/wiki/About-Us)
 
 
 ***

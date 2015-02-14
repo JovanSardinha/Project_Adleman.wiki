@@ -11,8 +11,8 @@ Project Adleman, is a machine learning project that is exploring techniques to c
 ***
 
 _Notable links (provided by Kaggle):_
-* [Detailed problem description] (https://www.kaggle.com/c/malware-classification).  
-* [Evaluation criteria](https://www.kaggle.com/c/malware-classification/details/evaluation).   
-* [Competition Rules](https://www.kaggle.com/c/malware-classification/rules).   
-* [Prizes](https://www.kaggle.com/c/malware-classification/details/prizes).
-* [Timelines](https://www.kaggle.com/c/malware-classification/details/timeline).   
+* [Detailed problem description] (https://www.kaggle.com/c/malware-classification)  
+* [Evaluation criteria](https://www.kaggle.com/c/malware-classification/details/evaluation)   
+* [Competition Rules](https://www.kaggle.com/c/malware-classification/rules)   
+* [Prizes](https://www.kaggle.com/c/malware-classification/details/prizes)  
+* [Timelines](https://www.kaggle.com/c/malware-classification/details/timeline)   

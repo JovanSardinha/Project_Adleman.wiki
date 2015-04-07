@@ -1,11 +1,11 @@
 ## Background:
-Project Adleman, is a machine learning project that is exploring techniques to classify malware effectlively. The learnings form this project were used to compete in the Microsoft Malware Challange (BIG 2015) hosted by Kaggle.  
+Project Adleman, is a machine learning project that is exploring techniques to classify Malware. The learnings form this project were used to compete in the Microsoft Malware Challange (BIG 2015) hosted by Kaggle.  
 
 ## Table of Contents:
 1. [Architecture Used](https://github.com/JovanSardinha/Project_Adleman/wiki/Architecture-Used)
 2. [Exploratory Analysis](https://github.com/JovanSardinha/Project_Adleman/wiki/Exploratory-Analysis)  
 3. [Feature Engineering](https://github.com/JovanSardinha/Project_Adleman/wiki/Feature-Engineering)  
-10. [About Us](https://github.com/JovanSardinha/Project_Adleman/wiki/About-Us)
+4. [About Us](https://github.com/JovanSardinha/Project_Adleman/wiki/About-Us)
 
 
 ***

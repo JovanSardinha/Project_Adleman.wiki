@@ -4,5 +4,5 @@ In order to be effective in analyzing and classifying such large amounts of file
 
 For this challenge, Microsoft is providing the data science community with an unprecedented malware dataset and encouraging open-source progress on effective techniques for grouping variants of malware files into their respective families.
 
-Our final attempt provided us with a local score of 95.5% accuracy.
+**Our final attempt provided us with a local score of 95.5% accuracy.**
 
